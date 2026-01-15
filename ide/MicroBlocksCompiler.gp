@@ -38,14 +38,46 @@ method dumpTranslationTemplate SmallCompiler {
 
 method microBlocksSpecs SmallCompiler {
 	return (array
+		'cat;Basic'
+		(array ' ' 'scroll_text'		'scroll text _ : pausing _ ms' 'str num' 'Hi!' 100)
+		(array ' ' 'led_displayImage'	'display image _ : x _ y _' 'menu.led_imageMenu num num' 'happy' 1 1)
+		(array ' ' '[display:mbDisplay]'	'display _' 'microbitDisplay' 15237440)
+		'-'
+		(array 'h' 'whenStarted'		'when started')
+		(array ' ' 'forever'			'forever _' 'cmd')
+		(array ' ' 'waitMillis'			'wait _ millisecs' 'num' 500)
+		'-'
+		(array ' ' 'calliope_set_neopixels'			'Calliope set NeoPixels _ _ _' 'color color color')
+		(array ' ' 'calliope_set_all_neopixels_color'	'Calliope set all NeoPixels to _' 'color')
+	'cat;Motors'
+		(array ' ' 'csb_SetMotor'		'Calliope set motor _ to speed _ (-100~100)' 'menu.csb_motorPort num' 'M0' 100)
+		(array ' ' 'csb_StopMotor'		'Calliope stop motor _' 'menu.csb_motorPort' 'M0')
+	'cat;Music'
+		(array ' ' 'play tone'			'play note _ octave _ for _ ms' 'str.tone_NoteName num num' 'nt;c' 0 500)
+		(array ' ' 'playMIDIKey'		'play midi key _ for _ ms' 'num num' 60 500)
+		(array ' ' 'play frequency'		'play frequency _ for _ ms' 'num num' 261 500)
+		'-'
+		(array ' ' 'startTone'			'start tone _ Hz' 'num' 440)
+		(array ' ' 'stopTone'			'stop tone')
+
 	'cat;Output'
 		(array ' ' 'setUserLED'			'set user LED _' 'bool' true)
 		(array ' ' 'sayIt'				'say _ : _ : ...' 'str str str str str str str str str str str str' 123 '' '')
 		(array ' ' 'graphIt'			'graph _ : _ : ...' 'auto auto auto auto auto auto auto auto auto auto' 100)
 		(array ' ' '[misc:clearGraph]'	'clear graph')
 	'cat;Input'
+		(array 'h' 'whenButtonPressed'	'when button _ pressed' 'menu.buttonMenu' 'A')
+
 		(array 'r' 'buttonA'			'button A')
 		(array 'r' 'buttonB'			'button B')
+		'-'
+		(array 'r' '[sensors:tiltX]'		'tilt x')
+		(array 'r' '[sensors:tiltY]'		'tilt y')
+		(array 'r' '[sensors:tiltZ]'		'tilt z')
+		(array 'r' '[sensors:acceleration]'	'acceleration')
+		(array 'r' '[display:lightLevel]'	'light level')
+		(array 'r' '[sensors:temperature]'	'temperature (°C)')
+		(array 'r' '[sensors:magneticField]'	'magnetic field')
 		'-'
 		(array 'r' 'timer'				'timer')
 		(array ' ' 'resetTimer'			'reset timer')
@@ -64,6 +96,8 @@ method microBlocksSpecs SmallCompiler {
 		(array 'r' 'microsSince'		'microseconds since _ : end time _' 'num auto' 0 'now')
 		'-'
 		(array 'r' '[misc:connectedToIDE]'	'connected to IDE')
+
+		(array ' ' 'setAccelRange'		'set acceleration range _ g = 100' 'menu.accelerometerRange' '1')
 	'cat;Pins'
 		(array 'r' 'digitalReadOp'		'read digital pin _ : pull _' 'num menu.pullMenu' 1 'none')
 		(array 'r' 'analogReadOp'		'read analog pin _ : pull _' 'num menu.pullMenu' 1 'none')
@@ -98,11 +132,8 @@ method microBlocksSpecs SmallCompiler {
 		(array 'r' '[serial:dueRecv]'		'duelink receive')
 		(array 'r' '[serial:dueSend]'		'duelink send _ starting at _' 'auto num' 'aStringListOrByteArray' 1)
 	'cat;Control'
-		(array 'h' 'whenStarted'		'when started')
-		(array 'h' 'whenButtonPressed'	'when button _ pressed' 'menu.buttonMenu' 'A')
-		(array ' ' 'forever'			'forever _' 'cmd')
+
 		(array ' ' 'repeat'				'repeat _ _' 'num cmd' 10)
-		(array ' ' 'waitMillis'			'wait _ millisecs' 'num' 500)
 		'-'
 		(array ' ' 'if'					'if _ _ : else if _ _ : ...' 'bool cmd bool cmd')
 		'-'

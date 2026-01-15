@@ -499,7 +499,7 @@ method developerModeChanged MicroBlocksScripter {
 
 method categories MicroBlocksScripter {
 	initMicroBlocksSpecs (new 'SmallCompiler')
-	result = (list 'cat;Output' 'cat;Input' 'cat;Pins' 'cat;Comm' 'cat;Control' 'cat;Operators' 'cat;Variables' 'cat;Data' 'cat;My Blocks')
+	result = (list 'cat;Basic' 'cat;Input' 'cat;Music' 'cat;Motors' 'cat;Output' 'cat;Pins' 'cat;Comm' 'cat;Control' 'cat;Operators' 'cat;Variables' 'cat;Data' 'cat;My Blocks')
 	if (not (devMode)) {
 		removeAll result (list 'cat;Comm')
 	}

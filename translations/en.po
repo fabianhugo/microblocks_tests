@@ -1,3 +1,15 @@
+#. "Basic" blocks category label
+msgid "cat;Basic"
+msgstr "Basic"
+
+#. "Music" blocks category label
+msgid "cat;Music"
+msgstr "Music"
+
+#. "Motors" blocks category label
+msgid "cat;Motors"
+msgstr "Motors"
+
 #. "Output" blocks category label
 msgid "cat;Output"
 msgstr "Output"

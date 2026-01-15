@@ -14,6 +14,18 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 5.15.1\n"
 
+#. "Basic" blocks category label
+msgid "cat;Basic"
+msgstr "Grundlagen"
+
+#. "Music" blocks category label
+msgid "cat;Music"
+msgstr "Musik"
+
+#. "Motors" blocks category label
+msgid "cat;Motors"
+msgstr "Motoren"
+
 #. Name of data type, as in the dropdown menu in the ( (123) is a ( number v ) ) block
 msgid "number"
 msgstr "Zahl"
@@ -2791,7 +2803,7 @@ msgstr "analoge Pins"
 
 #. "Control" blocks category label
 msgid "cat;Control"
-msgstr "Steuerung"
+msgstr "Logik und Schleifen"
 
 #. Block in Control category
 msgid "repeat _ _"

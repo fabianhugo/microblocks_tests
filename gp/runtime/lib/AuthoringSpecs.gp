@@ -188,7 +188,9 @@ method blockColorForCategory AuthoringSpecs cat {
 		}
 	}
 	defaultColor = (colorHSV 205 0.83 0.87)
-	if ('Output' == cat) { return (colorHex '4852BF')
+	if ('Basic' == cat) { return (colorHex '4DBBBBFF')
+	} ('Music' == cat) { return (colorHex 'DF4600')
+	} ('Motors' == cat) { return (colorHex '008272')
 	} ('Input' == cat) { return (colorHex '9F42A5')
 	} ('Pins' == cat) { return (colorHex '548799')
 	} ('Comm' == cat) { return (colorHex '1E997A')
